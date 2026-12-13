@@ -22,7 +22,7 @@ Primary function of Template View is to play the view in Model View Controller.
 
 ## When to Use It
 
-The strength of Template Voew is that it allows you to compose the content of the page by looking at the page structure.
+The strength of Template View is that it allows you to compose the content of the page by looking at the page structure.
 In particular it nicely supports the idea of a graphic designer laying out a page with a programmer working on the helper.
 
 Template View has 2 significant weaknesses:
